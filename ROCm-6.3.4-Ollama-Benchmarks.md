@@ -1,4 +1,4 @@
-**For AMD GFX803 / RX570**
+**For my own AMD GFX803 / RX570**
 
 ### Ollama 0.6.6
 
