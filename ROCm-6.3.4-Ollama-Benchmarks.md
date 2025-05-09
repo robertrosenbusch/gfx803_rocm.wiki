@@ -1,3 +1,5 @@
+**For AMD GFX803 / RX570**
+
 ### Ollama 0.6.6
 
 | Model Name       | ROCm                | Ollama            | Prompt eval (t/s) | Response (t/s) | Total (t/s) | Prompt eval time(s) | Response time(s) | Total Time(s) |
