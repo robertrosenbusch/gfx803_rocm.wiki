@@ -1,5 +1,8 @@
 **For my own AMD GFX803 / RX570**
 
+
+You are able to find out my RAW-Ollama Benchmarks [here](https://github.com/robertrosenbusch/gfx803_rocm/tree/a91eaf1a1af63f405f77411992612e385ebd629c/benchmark/ollama)
+
 ### Ollama 0.6.6
 
 | Model Name       | ROCm                | Ollama            | Prompt eval (t/s) | Response (t/s) | Total (t/s) | Prompt eval time(s) | Response time(s) | Total Time(s) |
