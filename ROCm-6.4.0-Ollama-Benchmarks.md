@@ -3,6 +3,18 @@
 
 You are able to find out my RAW-Ollama Benchmarks [here](https://github.com/robertrosenbusch/gfx803_rocm/tree/a91eaf1a1af63f405f77411992612e385ebd629c/benchmark/ollama)
 
+### Ollama 0.9.0
+
+| Model Name               | ROCm | Ollama | Prompt eval (t/s) | Response (t/s) | Total (t/s) | Prompt eval time(s) | Response time(s) | Total Time(s) |
+|--------------------------|------|--------|-------------------|----------------|-------------|---------------------|------------------|----------------|
+| deepseek-r1:8b           | 6.4  | 0.9.0  | 1441.86           | 15.84          | 15.94       | 0.01                | 184.82           | 184.87         |
+| deepseek-r1:latest       | 6.4  | 0.9.0  | 240.32            | 15.84          | 15.93       | 0.08                | 188.58           | 249.05         |
+| gemma3:4b                | 6.4  | 0.9.0  | 90.30             | 25.57          | 25.88       | 0.35                | 72.83            | 95.99          |
+| llama2:7b                | 6.4  | 0.9.0  | 881.88            | 27.52          | 29.14       | 0.06                | 32.96            | 37.36          |
+| llama3.1:8b              | 6.4  | 0.9.0  | 563.10            | 18.74          | 19.35       | 0.06                | 55.70            | 60.88          |
+| mistral:latest           | 6.4  | 0.9.0  | 412.83            | 27.89          | 28.83       | 0.06                | 24.70            | 29.34          |
+| qwen2.5:latest           | 6.4  | 0.9.0  | 338.49            | 18.40          | 19.70       | 0.22                | 52.87            | 66.40          |
+
 ### Ollama 0.6.6
 
 | Model Name       | ROCm                | Ollama            | Prompt eval (t/s) | Response (t/s) | Total (t/s) | Prompt eval time(s) | Response time(s) | Total Time(s) |
