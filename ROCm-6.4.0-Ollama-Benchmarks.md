@@ -15,6 +15,18 @@ You are able to find out my RAW-Ollama Benchmarks [here](https://github.com/robe
 | mistral:latest           | 6.4  | 0.9.0  | 412.83            | 27.89          | 28.83       | 0.06                | 24.70            | 29.34          |
 | qwen2.5:latest           | 6.4  | 0.9.0  | 338.49            | 18.40          | 19.70       | 0.22                | 52.87            | 66.40          |
 
+### Ollama 0.7.0
+
+| Model Name       | ROCm | Ollama | Prompt eval (t/s) | Response (t/s) | Total (t/s) | Prompt eval time (s) | Response time (s) | Total Time (s) |
+|------------------|------|--------|-------------------|----------------|-------------|-----------------------|-------------------|----------------|
+| deepseek-r1:8b   | 6.4  | 0.7.0  | 314.27            | 17.88          | 18.15       | 0.07                  | 73.22             | 130.40         |
+| deepseek-r1:latest | 6.4 | 0.7.0  | 288.41            | 18.44          | 18.62       | 0.07                  | 110.27            | 165.89         |
+| gemma3:4b        | 6.4  | 0.7.0  | 90.11             | 25.44          | 25.78       | 0.36                  | 68.35             | 109.59         |
+| llama2:7b        | 6.4  | 0.7.0  | 909.32            | 26.89          | 28.44       | 0.06                  | 34.47             | 78.34          |
+| llama3.1:8b      | 6.4  | 0.7.0  | 534.70            | 18.37          | 18.86       | 0.07                  | 68.54             | 127.30         |
+| mistral:latest   | 6.4  | 0.7.0  | 53.55             | 27.14          | 27.49       | 0.47                  | 34.49             | 95.36          |
+| qwen2.5:latest   | 6.4  | 0.7.0  | 402.11            | 18.29          | 19.43       | 0.18                  | 60.97             | 108.76         |
+
 ### Ollama 0.6.6
 
 | Model Name       | ROCm                | Ollama            | Prompt eval (t/s) | Response (t/s) | Total (t/s) | Prompt eval time(s) | Response time(s) | Total Time(s) |
