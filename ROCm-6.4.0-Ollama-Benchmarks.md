@@ -1,7 +1,7 @@
 **For my own AMD GFX803 / RX570**
 
 
-You are able to find out my RAW-Ollama Benchmarks [here](https://github.com/robertrosenbusch/gfx803_rocm/tree/a91eaf1a1af63f405f77411992612e385ebd629c/benchmark/ollama)
+You are able to find out my RAW-Ollama Benchmarks [here](https://github.com/robertrosenbusch/gfx803_rocm/tree/main/benchmark/ollama)
 
 ### Ollama 0.9.0
 
